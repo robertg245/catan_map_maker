@@ -13,4 +13,4 @@ Rules for the extended version:
 First, no 6s or 8s can be right next to each other.
 Second, no 2s or 12s can be right next to each other.
 Third, a resource type cannot have more than 2 6s or 8s (known as red numbers), which guarantees that every resource gets at least one.
-Fourth, there can be no groupings of resource tiles more than 3 can occur.
+Fourth, there can be no groupings of 3 or more of the same resource type.
